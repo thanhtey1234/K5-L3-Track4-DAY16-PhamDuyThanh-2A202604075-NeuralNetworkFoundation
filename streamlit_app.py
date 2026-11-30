@@ -71,7 +71,7 @@ with st.sidebar:
     st.markdown("**Từ một bức ảnh,\nđến một dự đoán.**")
     st.caption("43 loại biển báo Đức · GTSRB\n\nMLP học trên HOG và màu sắc.")
     st.badge("Suy luận trên CPU", icon=":material/memory:", color="blue")
-    st.caption("Day 16 · Track 4\n\nPhạm Duy Thanh · 2A202604075")
+    st.caption("Day 16 · Track 4\n\nPhạm Duy Thành · 2A202604075")
 
 st.caption("AI20K / TRACK 4 / DAY 16")
 st.title("Đọc biển báo. Hiểu mạng nơ-ron.")
