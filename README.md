@@ -16,6 +16,8 @@
 
 **Day 16 · Buổi 1 Track 4 · Bài nộp cá nhân.** Xem [hướng dẫn nộp bài](SUBMISSION.md).
 
+**Demo web:** chạy `.\.venv\Scripts\python.exe -m streamlit run streamlit_app.py` rồi mở http://localhost:8501. Xem [hướng dẫn demo](DEMO.md) để thử ảnh, xem thí nghiệm và giải thích mô hình.
+
 Xe tự hành phải biết ngay đó là biển STOP hay giới hạn tốc độ. Trong 120 phút bạn huấn luyện một **MLP** nhận biển báo **ngay trên laptop (CPU)**, vặn từng núm (learning rate, momentum, optimizer, batch, dropout…) và đọc ra điều chúng làm với đường cong loss, với từng ảnh đoán đúng/sai, với gradient của từng lớp.
 
 Mục tiêu không phải *gõ* backprop, mà là **kiểm soát được một lần huấn luyện**: đoán trước kết quả, nhìn đường cong để biết mô hình *underfit* hay *overfit*, nhận ra gradient *nổ* hay *biến mất*, rồi giải thích bằng bằng chứng.

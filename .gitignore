@@ -6,3 +6,6 @@ __pycache__/
 .ipynb_checkpoints/
 .venv/
 .DS_Store
+
+# Model, logs and generated figures from the separate study notebook.
+study/output/
